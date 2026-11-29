@@ -127,7 +127,11 @@ git status --short
 
 ## GitHub Pages
 
-이번 작업에서는 게시하지 않습니다. 기존 사이트 인덱스는 영문 `Instructions/Labs`를 조회하며, Jekyll 설정과 인덱스를 변경하지 않습니다. 게시를 요청하면 한국어 실습 경로로 인덱스를 갱신하고 실제 페이지와 자산을 검증합니다.
+2026-11-30 사용자 요청에 따라 GitHub Pages 게시를 진행합니다. 사이트 인덱스는 한국어 `Instructions-kr/Labs/`만 조회합니다. 영문 실습과 기존 Jekyll 테마는 유지합니다.
+
+- 게시 원본: `main` 브랜치의 루트(`/`).
+- 사이트 URL: https://hahaysh.github.io/MS-4019-Transform-your-everyday-business-processes-with-agents-kr/
+- 게시 상태: 설정 및 빌드 확인 중. 완료 후 실제 페이지와 자산 검증 결과를 기록합니다.
 
 예상 실습 URL 형식:
 
