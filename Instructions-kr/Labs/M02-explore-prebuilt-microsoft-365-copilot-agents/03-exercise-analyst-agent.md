@@ -31,9 +31,9 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
 
 1. 환영 메시지가 표시되면 건너뜁니다.
 
-1. **Microsoft Copilot** 탐색 창의 **에이전트(Agents)** 섹션에서 **Analyst** 를 선택합니다. 표시되지 않으면 **더 많은 에이전트(More agents)** 를 선택하고, **에이전트 스토어(Agent Store)** 창의 **Microsoft에서 제작(Built by Microsoft)** 섹션에서 **Analyst** 를 선택합니다.
+1. **Microsoft Copilot** 왼쪽 메뉴의 **플러그 인** 으로 들어가서 **Microsoft에서 빌드** 를 선택합니다. 표시되지 않으면 **자세히 보기** 를 선택하고, **Analyst** 를 선택하고 **열기**를 선택합니다.
 
-1. **Analyst** 에이전트 창이 표시됩니다. 프롬프트 필드에서 더하기 기호(**+**) 모양의 **원본 추가 및 관리(Add and manage sources)** 아이콘을 선택합니다.
+1. **분석기(Analyst)** 독립실행 에이전트 창이 표시됩니다. 프롬프트 필드에서 더하기 기호(**+**) 모양을 클릭하니다.
 
 1. 메뉴에서 **이미지 및 파일 업로드(Upload images and files)** 를 선택합니다. **파일 탐색기(File Explorer)** 에서 **다운로드(Downloads)** 폴더로 이동하고 앞서 다운로드한 **Project Nexus Survey Results** 파일을 선택한 다음 **열기(Open)** 를 선택합니다.
 
