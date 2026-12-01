@@ -91,6 +91,64 @@ class TranslationValidationTests(unittest.TestCase):
         target = (repo / "Instructions-kr" / relative).read_text(encoding="utf-8")
         return relative, source, target
 
+    def test_inline_prompts_can_move_to_copyable_blocks_in_order(self) -> None:
+        header = "---\nlab:\n    title: 'Lab'\n---\n# \uc2e4\uc2b5\n\n"
+        source = (
+            header
+            + "1. Open `https://example.com` and enter `Summarize [Topic X]`.\n"
+            + "1. Enter `Yes`.\n"
+        )
+        target = (
+            header
+            + "1. Open `https://example.com`.\n\n"
+            + "   ```prompt\n   Summarize [Topic X]\n   ```\n\n"
+            + "   ```prompt\n   [Topic X] \uc694\uc57d\n   ```\n\n"
+            + "1. Continue.\n\n   ```prompt\n   Yes\n   ```\n"
+        )
+        self.assertEqual(
+            [], self.validate_documents(source, target, prefer_powershell=False)
+        )
+        for changed in (
+            target.replace("Summarize [Topic X]", "Summarize [Topic Y]"),
+            target.replace("https://example.com", "https://other.example.com"),
+            target.replace("   Yes\n", "   Summarize [Topic X]\n").replace(
+                "   Summarize [Topic X]\n", "   Yes\n", 1
+            ),
+        ):
+            with self.subTest(target=changed):
+                errors = self.validate_documents(
+                    source, changed, prefer_powershell=False
+                )
+                self.assertTrue(
+                    any("inline-code value changed or moved" in error for error in errors)
+                )
+
+    def test_non_prompt_blocks_cannot_replace_inline_inputs(self) -> None:
+        header = "---\nlab:\n    title: 'Lab'\n---\n# \uc2e4\uc2b5\n\n"
+        source = header + "1. Enter `Summarize [Topic X]`.\n"
+        for language in ("text", "python"):
+            target = (
+                header
+                + f"1. Continue.\n\n```{language}\nSummarize [Topic X]\n```\n"
+                + "\n```prompt\nUse `Summarize [Topic X]` here\n```\n"
+            )
+            with self.subTest(language=language):
+                errors = self.validate_documents(
+                    source, target, prefer_powershell=False
+                )
+                self.assertTrue(
+                    any("inline-code value changed or moved" in error for error in errors)
+                )
+
+    def test_repeated_inline_inputs_still_require_repeated_values(self) -> None:
+        header = "---\nlab:\n    title: 'Lab'\n---\n# \uc2e4\uc2b5\n\n"
+        source = header + "1. Enter `Yes`, then enter `Yes` again.\n"
+        target = header + "1. Continue.\n\n```prompt\nYes\n```\n"
+        errors = self.validate_documents(source, target, prefer_powershell=False)
+        self.assertTrue(
+            any("inline-code value changed or moved" in error for error in errors)
+        )
+
     def test_azurecli_reordering_is_opt_in_and_command_changes_still_fail(self) -> None:
         header = "---\nlab:\n    title: 'Lab'\n---\n# \uc2e4\uc2b5\n\n"
         bash, powershell = shell_examples("azurecli", "Powershell")

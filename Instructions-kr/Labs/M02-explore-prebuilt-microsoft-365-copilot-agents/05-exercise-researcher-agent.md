@@ -28,7 +28,7 @@ lab:
 
 1. **Microsoft Copilot** 탐색 창의 **에이전트(Agents)** 섹션에서 **Researcher** 를 선택합니다. 표시되지 않으면 **더 많은 에이전트(More agents)** 를 선택하고, **에이전트 스토어(Agent Store)** 창의 **Microsoft에서 제작(Built by Microsoft)** 섹션에서 **Researcher** 를 선택합니다.
 
-1. **Researcher** 에이전트 창이 표시됩니다. 프롬프트 필드에 다음 요청을 입력하되, `<Topic X>`를 조직에서 참여한 실제 프로젝트 이름이나 주제로 바꿉니다. 영문 입력값은 `Help me gather and summarize all recent discussions, documents, and emails related to <Topic X> from the past 90 days`입니다. 영문 또는 한국어 블록 중 하나를 사용합니다.
+1. **Researcher** 에이전트 창이 표시됩니다. 프롬프트 필드에 다음 영문 또는 한국어 요청 중 하나를 입력하되, `<Topic X>`를 조직에서 참여한 실제 프로젝트 이름이나 주제로 바꿉니다.
 
    ```prompt
    Help me gather and summarize all recent discussions, documents, and emails related to <Topic X> from the past 90 days
@@ -46,7 +46,7 @@ lab:
 
 1. **Researcher** 결과를 검토한 뒤 범위를 더 구체화할지 결정합니다. 예를 들어 다음과 같이 요청할 수 있습니다.
 
-    - `List any action items for me`.
+    - 내가 수행할 작업 목록
 
       ```prompt
       List any action items for me
@@ -56,7 +56,7 @@ lab:
       제가 수행해야 할 작업을 나열해 주세요.
       ```
 
-    - `Provide more details on the meeting with <person's name>`.
+    - 특정 인물과의 모임 세부 정보
 
       ```prompt
       Provide more details on the meeting with <person's name>
@@ -66,7 +66,7 @@ lab:
       <person's name>과의 모임에 대해 더 자세히 알려 주세요.
       ```
 
-    - `Summarize the key decisions from these communications`.
+    - 의사소통 내용의 주요 결정 사항 요약
 
       ```prompt
       Summarize the key decisions from these communications
@@ -76,7 +76,7 @@ lab:
       이 의사소통 내용에서 주요 결정 사항을 요약해 주세요.
       ```
 
-    - `Draft an email to the team about the project participation`.
+    - 프로젝트 참여에 관한 팀 이메일 초안
 
       ```prompt
       Draft an email to the team about the project participation
@@ -88,7 +88,7 @@ lab:
 
 1. Researcher 에이전트에 다른 요청도 자유롭게 제출합니다. 어떤 유형의 요청에 답할 수 있는지 알아보는 기회로 활용합니다. 다음 중 관심 있는 프롬프트를 입력하거나 직접 작성한 프롬프트를 사용합니다.
     - 일반 조사 및 정보 수집:
-        - `Summarize all recent documents, chats, and emails related to [Topic X]`.
+        - 특정 주제와 관련된 최근 문서, 채팅, 이메일 요약
 
           ```prompt
           Summarize all recent documents, chats, and emails related to [Topic X]
@@ -98,7 +98,7 @@ lab:
           [Topic X]와 관련된 모든 최근 문서, 채팅, 이메일을 요약해 주세요.
           ```
 
-        - `What decisions have been made about [Topic X] in the past month`?
+        - 지난 한 달 동안의 결정 사항 확인
 
           ```prompt
           What decisions have been made about [Topic X] in the past month
@@ -108,7 +108,7 @@ lab:
           지난 한 달 동안 [Topic X]에 관해 어떤 결정이 내려졌나요?
           ```
 
-        - `Find and summarize feedback on our updated remote work policy`.
+        - 업데이트된 원격 근무 정책에 대한 피드백 검색 및 요약
 
           ```prompt
           Find and summarize feedback on our updated remote work policy
@@ -118,7 +118,7 @@ lab:
           업데이트된 원격 근무 정책에 대한 피드백을 찾아 요약해 주세요.
           ```
 
-        - `List key deliverables and deadlines discussed in recent meetings about [Topic X]`.
+        - 최근 모임에서 논의한 주요 결과물과 마감일
 
           ```prompt
           List key deliverables and deadlines discussed in recent meetings about [Topic X]
@@ -128,7 +128,7 @@ lab:
           [Topic X]에 관한 최근 모임에서 논의한 주요 결과물과 마감일을 나열해 주세요.
           ```
 
-        - `Who are the main contributors to [Topic X]`?
+        - 특정 주제에 기여하는 주요 인물 확인
 
           ```prompt
           Who are the main contributors to [Topic X]
@@ -139,7 +139,7 @@ lab:
           ```
 
     - 모임 준비:
-        - `Help me prepare for an upcoming meeting by summarizing recent communication and shared files about [Topic X]`.
+        - 최근 의사소통 내용과 공유 파일을 요약하여 모임 준비
 
           ```prompt
           Help me prepare for an upcoming meeting by summarizing recent communication and shared files about [Topic X]
@@ -149,7 +149,7 @@ lab:
           [Topic X]에 관한 최근 의사소통 내용과 공유 파일을 요약하여 예정된 모임을 준비하도록 도와주세요.
           ```
 
-        - `What topics have been discussed in past weekly team syncs`?
+        - 이전 주간 팀 모임의 논의 주제
 
           ```prompt
           What topics have been discussed in past weekly team syncs
@@ -159,7 +159,7 @@ lab:
           이전 주간 팀 모임에서는 어떤 주제를 논의했나요?
           ```
 
-        - `What follow-up actions did I miss from last Thursday's leadership meeting`?
+        - 지난 목요일 리더십 모임에서 놓친 후속 조치
 
           ```prompt
           What follow-up actions did I miss from last Thursday's leadership meeting
@@ -170,7 +170,7 @@ lab:
           ```
 
     - 진행 상황 및 상태 업데이트:
-        - `Summarize the current status and blockers for [Topic X]`.
+        - 현재 상태와 진행을 가로막는 문제 요약
 
           ```prompt
           Summarize the current status and blockers for [Topic X]
@@ -180,7 +180,7 @@ lab:
           [Topic X]의 현재 상태와 진행을 가로막는 문제를 요약해 주세요.
           ```
 
-        - `What progress has been made on [Topic X] based on email and Teams updates`?
+        - 이메일과 Teams 업데이트를 바탕으로 진행 상황 확인
 
           ```prompt
           What progress has been made on [Topic X] based on email and Teams updates
@@ -190,7 +190,7 @@ lab:
           이메일과 Teams 업데이트를 바탕으로 [Topic X]가 얼마나 진행되었는지 알려 주세요.
           ```
 
-        - `Generate a one-page update on [Topic X] for next week's check-in`.
+        - 다음 주 점검을 위한 한 페이지 분량의 업데이트
 
           ```prompt
           Generate a one-page update on [Topic X] for next week's check-in
@@ -201,7 +201,7 @@ lab:
           ```
 
     - 미해결 질문 및 누락 사항:
-        - `What open questions remain about [Topic X]`?
+        - 아직 해결되지 않은 질문 확인
 
           ```prompt
           What open questions remain about [Topic X]
@@ -211,7 +211,7 @@ lab:
           [Topic X]에 관해 아직 해결되지 않은 질문은 무엇인가요?
           ```
 
-        - `Which action items from the last review meeting are still incomplete`?
+        - 지난 검토 모임의 미완료 작업 확인
 
           ```prompt
           Which action items from the last review meeting are still incomplete
@@ -222,7 +222,7 @@ lab:
           ```
 
     - 문서 검색 및 인사이트:
-        - `Find the latest version of [Topic X] and summarize key updates`.
+        - 최신 버전 검색 및 주요 업데이트 요약
 
           ```prompt
           Find the latest version of [Topic X] and summarize key updates
@@ -232,7 +232,7 @@ lab:
           [Topic X]의 최신 버전을 찾아 주요 업데이트를 요약해 주세요.
           ```
 
-        - `List and link to all budget files created in the last 60 days for [Topic X]`.
+        - 지난 60일 동안 만든 예산 파일 목록과 링크
 
           ```prompt
           List and link to all budget files created in the last 60 days for [Topic X]
@@ -242,7 +242,7 @@ lab:
           지난 60일 동안 [Topic X]를 위해 만든 모든 예산 파일을 나열하고 링크를 제공해 주세요.
           ```
 
-        - `Summarize contents of shared documents related to [Topic X]`.
+        - 특정 주제와 관련된 공유 문서 요약
 
           ```prompt
           Summarize contents of shared documents related to [Topic X]

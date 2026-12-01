@@ -38,7 +38,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
 1. 자신의 데이터를 사용하여 에이전트와 상호 작용하는 것이 목표입니다. 먼저 기본 제공 프롬프트 제안을 검토하고 에이전트 페이지에 표시된 예제 프롬프트를 한두 개 실행합니다.
 
 1. 예제 프롬프트를 테스트한 뒤 에이전트가 지원하는 쿼리나 작업을 3~5개 실행합니다. 일정, 이메일, 파일, 조직 데이터 등 어떤 데이터에 접근할 수 있는지 살펴봅니다. 프로젝트와 선택한 에이전트에 맞는 프롬프트를 입력합니다. 다음 예제를 참고하여 아이디어를 얻을 수 있습니다. 각 예제에서 영문 또는 한국어 블록 중 하나를 입력합니다.
-   - `Analyze a team activity` (에이전트가 지원하는 경우)
+   - 팀 활동 분석 (에이전트가 지원하는 경우)
 
      ```prompt
      Analyze a team activity
@@ -48,7 +48,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      팀 활동을 분석해 주세요.
      ```
 
-   - `Identify key files, tasks, or trends`
+   - 주요 파일, 작업 또는 추세 확인
 
      ```prompt
      Identify key files, tasks, or trends
@@ -58,7 +58,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      주요 파일, 작업 또는 추세를 찾아 주세요.
      ```
 
-   - `Ask how to onboard a new system`
+   - 새 시스템 도입 방법 안내
 
      ```prompt
      Ask how to onboard a new system
@@ -68,7 +68,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      새 시스템을 도입하는 방법을 알려 주세요.
      ```
 
-   - `Help brainstorm an upcoming project`
+   - 예정된 프로젝트의 아이디어 구상
 
      ```prompt
      Help brainstorm an upcoming project
@@ -78,7 +78,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      예정된 프로젝트의 아이디어를 구상하도록 도와주세요.
      ```
 
-   - `Provide advice on how to progress through your career path`
+   - 경력 개발을 위한 조언
 
      ```prompt
      Provide advice on how to progress through your career path
@@ -88,7 +88,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      경력 목표를 향해 발전할 수 있는 방법을 조언해 주세요.
      ```
 
-   - `Provide feedback on a writing project`
+   - 글쓰기 프로젝트에 대한 피드백
 
      ```prompt
      Provide feedback on a writing project
@@ -99,7 +99,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      ```
 
 1. 이제 요약, 목록, 문서 또는 실행 계획과 같은 구체적인 결과물을 만들어 달라고 요청합니다. 예를 들면 다음과 같습니다.
-   - `Review missed messages and generate a follow-up plan`
+   - 놓친 메시지 검토 및 후속 조치 계획
 
      ```prompt
      Review missed messages and generate a follow-up plan
@@ -109,7 +109,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      놓친 메시지를 검토하고 후속 조치 계획을 만들어 주세요.
      ```
 
-   - `Draft a status update or meeting preparation document`
+   - 진행 상황 보고나 모임 준비 문서의 초안
 
      ```prompt
      Draft a status update or meeting preparation document
@@ -119,7 +119,7 @@ Microsoft Copilot에서 전문화된 AI 에이전트의 종류가 늘어나면�
      진행 상황 보고나 모임 준비 문서의 초안을 작성해 주세요.
      ```
 
-   - `Create a report that summarizes email threads or conversations`
+   - 이메일 스레드나 대화를 요약한 보고서
 
      ```prompt
      Create a report that summarizes email threads or conversations

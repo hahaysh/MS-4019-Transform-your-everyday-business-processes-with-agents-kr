@@ -7,6 +7,7 @@ import argparse
 import re
 import sys
 from pathlib import Path
+from textwrap import dedent
 from urllib.parse import unquote
 
 
@@ -191,6 +192,29 @@ def outside_fences(text: str) -> str:
     return "\n".join(output)
 
 
+def input_values(text: str) -> list[str]:
+    values: list[str] = []
+    lines = text.splitlines()
+    index = 0
+    while index < len(lines):
+        match = FENCE_START.match(lines[index])
+        if not match:
+            values.extend(INLINE_CODE.findall(lines[index]))
+            index += 1
+            continue
+
+        ticks, language = match.groups()
+        closing = re.compile(r"^\s*" + re.escape(ticks) + r"\s*$")
+        index += 1
+        start = index
+        while index < len(lines) and not closing.match(lines[index]):
+            index += 1
+        if language == "prompt":
+            values.append(dedent("\n".join(lines[start:index])).strip())
+        index += 1
+    return values
+
+
 def is_subsequence(source: list[object], target: list[object]) -> bool:
     position = 0
     for item in source:
@@ -321,9 +345,12 @@ def validate(
             errors.append(f"{label}: an original fenced block changed or moved")
 
         source_inline = INLINE_CODE.findall(outside_fences(validation_source))
-        target_inline = INLINE_CODE.findall(outside_fences(target))
-        if not is_subsequence(source_inline, target_inline):
-            errors.append(f"{label}: an original inline-code value changed or moved")
+        target_inputs = input_values(target)
+        if not is_subsequence(source_inline, target_inputs):
+            errors.append(
+                f"{label}: an original inline-code value changed or moved "
+                "(checked inline code and prompt blocks)"
+            )
 
         korean_prompts = [
             body

@@ -37,7 +37,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
 
 1. 메뉴에서 **이미지 및 파일 업로드(Upload images and files)** 를 선택합니다. **파일 탐색기(File Explorer)** 에서 **다운로드(Downloads)** 폴더로 이동하고 앞서 다운로드한 **Project Nexus Survey Results** 파일을 선택한 다음 **열기(Open)** 를 선택합니다.
 
-1. 프롬프트 필드에서 연결된 Project Nexus Survey Results 파일 옆에 다음 프롬프트를 입력합니다. 영문 입력값은 `Analyze this spreadsheet and tell me the top three trends`입니다.
+1. 프롬프트 필드에서 연결된 Project Nexus Survey Results 파일 옆에 다음 영문 또는 한국어 프롬프트 중 하나를 입력합니다.
 
    ```prompt
    Analyze this spreadsheet and tell me the top three trends
@@ -50,7 +50,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
    > [!NOTE]
    > Analyst가 최종 추세 목록을 만들기 위해 여러 Python 명령을 실행하는 과정을 살펴봅니다. 모든 명령을 실행하여 결과를 집계하고 주요 추세 세 가지를 판단하는 데 1분 정도 걸릴 수 있습니다. 각 명령 아래에는 해당 결과의 설명이 표시됩니다. 아래로 계속 스크롤하여 주요 추세 세 가지를 확인합니다.
 
-1. 각 범주를 더 자세히 살펴보려면 다음 프롬프트를 입력합니다. 영문 입력값은 `What is the average rating for each survey category?`입니다.
+1. 각 범주를 더 자세히 살펴보려면 다음 영문 또는 한국어 프롬프트 중 하나를 입력합니다.
 
    ```prompt
    What is the average rating for each survey category?
@@ -60,7 +60,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
    각 설문 범주의 평균 평점은 얼마인가요?
    ```
 
-1. Analyst 에이전트의 응답을 검토합니다. 후속 작업을 제안하거나 시각적 비교 자료를 만들지 묻는다면 프롬프트 필드에 **`Yes`(예)** 를 입력하고 제출합니다. 다음 영문 또는 한국어 응답을 사용할 수 있습니다.
+1. Analyst 에이전트의 응답을 검토합니다. 후속 작업을 제안하거나 시각적 비교 자료를 만들지 묻는다면 다음 영문 또는 한국어 응답 중 하나를 프롬프트 필드에 입력하고 제출합니다.
 
   ```prompt
   Yes
@@ -70,7 +70,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
   예
   ```
 
-  시각적 비교 자료 생성을 제안하지 않으면 다음 프롬프트를 입력합니다. 영문 입력값은 `Create a bar chart comparing the average ratings for Project Satisfaction, Communication Effectiveness, Timeline Adherence, and Overall Experience.`입니다.
+  시각적 비교 자료 생성을 제안하지 않으면 다음 영문 또는 한국어 프롬프트 중 하나를 입력합니다.
 
    ```prompt
    Create a bar chart comparing the average ratings for Project Satisfaction, Communication Effectiveness, Timeline Adherence, and Overall Experience.
@@ -87,7 +87,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
 
 1. 이제 원하는 만큼 Analyst 에이전트로 설문 결과를 분석합니다. 직접 만든 프롬프트를 입력하거나 원하는 분석 유형에 따라 다음 예제를 사용합니다.
    - 정량 분석 프롬프트:
-      - `Which category received the highest average rating, and which received the lowest?`
+      - 평균 평점이 가장 높은 범주와 가장 낮은 범주 비교
 
         ```prompt
         Which category received the highest average rating, and which received the lowest?
@@ -97,7 +97,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         평균 평점이 가장 높은 범주와 가장 낮은 범주는 무엇인가요?
         ```
 
-      - `How many participants rated the project satisfaction as 4 or higher?`
+      - 프로젝트 만족도에 4점 이상을 준 참여자 수
 
         ```prompt
         How many participants rated the project satisfaction as 4 or higher?
@@ -107,7 +107,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         프로젝트 만족도에 4점 이상을 준 참여자는 몇 명인가요?
         ```
 
-      - `What percentage of participants rated timeline adherence below 3?`
+      - 일정 준수에 3점 미만을 준 참여자 비율
 
         ```prompt
         What percentage of participants rated timeline adherence below 3?
@@ -117,7 +117,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         일정 준수에 3점 미만을 준 참여자의 비율은 얼마인가요?
         ```
 
-      - `Can you identify any correlations between communication effectiveness and overall experience?`
+      - 의사소통의 효과와 전반적인 경험의 상관관계
 
         ```prompt
         Can you identify any correlations between communication effectiveness and overall experience?
@@ -128,7 +128,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         ```
 
    - 정성 분석 프롬프트:
-      - `Summarize the most common themes in the comments section.`
+      - 의견란의 주요 주제 요약
 
         ```prompt
         Summarize the most common themes in the comments section.
@@ -138,7 +138,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         의견란에서 가장 자주 등장하는 주제를 요약해 주세요.
         ```
 
-      - `Are there any recurring concerns or suggestions mentioned in the comments?`
+      - 반복되는 우려 사항과 제안 확인
 
         ```prompt
         Are there any recurring concerns or suggestions mentioned in the comments?
@@ -148,7 +148,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         의견에서 반복적으로 언급되는 우려 사항이나 제안이 있나요?
         ```
 
-      - `Identify any comments that mention issues with communication or timeline.`
+      - 의사소통이나 일정 문제를 언급한 의견 검색
 
         ```prompt
         Identify any comments that mention issues with communication or timeline.
@@ -159,7 +159,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         ```
 
    - 인사이트 및 권장 사항 프롬프트:
-      - `Based on the survey data, what are the top three strengths of Project Nexus?`
+      - Project Nexus의 주요 강점 세 가지
 
         ```prompt
         Based on the survey data, what are the top three strengths of Project Nexus?
@@ -169,7 +169,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         설문 데이터를 바탕으로 Project Nexus의 가장 큰 강점 세 가지를 알려 주세요.
         ```
 
-      - `What are the key areas for improvement suggested by the participants?`
+      - 참여자가 제안한 주요 개선 영역
 
         ```prompt
         What are the key areas for improvement suggested by the participants?
@@ -179,7 +179,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         참여자들이 제안한 주요 개선 영역은 무엇인가요?
         ```
 
-      - `Provide a summary report of the survey findings with actionable recommendations.`
+      - 실행 가능한 권장 사항을 포함한 요약 보고서
 
         ```prompt
         Provide a summary report of the survey findings with actionable recommendations.
@@ -190,7 +190,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         ```
 
    - 정량 데이터 시각화 프롬프트:
-      - `Generate a pie chart of overall ratings distribution.`
+      - 전반적인 평점 분포를 보여 주는 원형 차트
 
         ```prompt
         Generate a pie chart of overall ratings distribution.
@@ -200,7 +200,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         전반적인 평점 분포를 보여 주는 원형 차트를 만들어 주세요.
         ```
 
-      - `Create a radar chart comparing the average ratings across all survey categories.`
+      - 설문 범주별 평균 평점을 비교하는 방사형 차트
 
         ```prompt
         Create a radar chart comparing the average ratings across all survey categories.
@@ -210,7 +210,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         모든 설문 범주의 평균 평점을 비교하는 방사형 차트를 만들어 주세요.
         ```
 
-      - `Plot a histogram of the satisfaction ratings to see their distribution.`
+      - 만족도 평점 분포를 보여 주는 히스토그램
 
         ```prompt
         Plot a histogram of the satisfaction ratings to see their distribution.
@@ -220,7 +220,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         만족도 평점의 분포를 확인할 수 있도록 히스토그램을 그려 주세요.
         ```
 
-      - `Generate a scatter plot to analyze the relationship between Communication Effectiveness and Overall Experience.`
+      - 의사소통의 효과와 전반적인 경험의 관계를 보여 주는 산점도
 
         ```prompt
         Generate a scatter plot to analyze the relationship between Communication Effectiveness and Overall Experience.
@@ -230,7 +230,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         Communication Effectiveness와 Overall Experience의 관계를 분석하는 산점도를 만들어 주세요.
         ```
 
-      - `Create a correlation heatmap for all numeric rating categories.`
+      - 숫자 평점 범주의 상관관계 히트맵
 
         ```prompt
         Create a correlation heatmap for all numeric rating categories.
@@ -240,7 +240,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         숫자로 평가한 모든 범주의 상관관계 히트맵을 만들어 주세요.
         ```
 
-      - `Make a box plot for each rating category to show the range and quartiles.`
+      - 평점 범주별 범위와 사분위수를 보여 주는 상자 그림
 
         ```prompt
         Make a box plot for each rating category to show the range and quartiles.
@@ -250,7 +250,7 @@ Microsoft Copilot의 기본 제공 Analyst 에이전트를 사용하여 Excel �
         각 평점 범주의 범위와 사분위수를 보여 주는 상자 그림을 만들어 주세요.
         ```
 
-      - `Plot a line graph showing timeline adherence ratings over participants ordered by Participant ID.`
+      - 참여자 ID 순서에 따른 일정 준수 평점 꺾은선 그래프
 
         ```prompt
         Plot a line graph showing timeline adherence ratings over participants ordered by Participant ID.
